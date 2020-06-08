@@ -1,1 +1,1 @@
-Welcome to the mphys-titanic wiki!
+**Instructions for the MPhys Project**
