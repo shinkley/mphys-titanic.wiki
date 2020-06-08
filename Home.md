@@ -1,4 +1,4 @@
 **Instructions for the MPhys Project**
 
 Here are some useful links: 
-# adasdasd
+1. VIP documentation `http://vip.readthedocs.io`
