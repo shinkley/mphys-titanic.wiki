@@ -6,10 +6,11 @@ The repository aims to provide a platform ... mphys-titanic includes tools for d
 
 Please go to the side bars to search for relevant topics. To update the scripts, please log the update in the corresponding README.md 
 
-If you have more questions regarding the scripts, please contact the developer who is responsible for the section (contacts can be found within the README.md) 
+If you have more questions regarding the scripts, please contact the developer who is responsible for the section (contacts can be found within the README.md)
+
 
 
 
 Useful Websites and Links:
-1. [VIP documentation](http://vip.readthedocs.io)
-2. NASA ADS 
+* [VIP documentation](http://vip.readthedocs.io) - the main package we use for data processing, tutorial and notebooks can be found in this website.  
+* NASA ADS 
