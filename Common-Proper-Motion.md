@@ -1,1 +1,1 @@
-**Instruction for the Common Proper Motion**
+**How to Use CPM**
