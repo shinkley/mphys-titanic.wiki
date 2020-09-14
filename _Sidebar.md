@@ -13,4 +13,4 @@ Data Processing
 
 Others
 * Credits
-* FAQ
+* [FAQ](https://github.com/BrendanWilby/mphys-titanic/wiki/FAQ)
