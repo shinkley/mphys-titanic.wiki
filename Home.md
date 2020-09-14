@@ -13,4 +13,4 @@ If you have more questions regarding the scripts, please contact the developer w
 
 Useful Websites and Links:
 * [VIP documentation](http://vip.readthedocs.io) - the main package we use for data processing, tutorial and notebooks can be found in this website.  
-* NASA ADS 
+* [NASA/ADS](https://ui.adsabs.harvard.edu) - astrophysics data system to find relevant papers 
