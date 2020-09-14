@@ -1,8 +1,8 @@
-Getting started
+**Getting started**
 * [Background](https://github.com/BrendanWilby/mphys-titanic/wiki/Background)
 * 
 
-Data Processing
+**Data Processing**
 * Angular Differential Imaging (ADI) 
 * Reference Differential Imaging (RDI)
 * [Age Isochrone](https://github.com/BrendanWilby/mphys-titanic/wiki/Age-Isochrone)
@@ -11,6 +11,6 @@ Data Processing
 * [Common Proper Motion](https://github.com/BrendanWilby/mphys-titanic/wiki/Common-Proper-Motion)
 * [Sensitivity Analysis (QMESS)](https://github.com/BrendanWilby/mphys-titanic/wiki/QMESS)
 
-Others
+**Others**
 * Credits
 * [FAQ](https://github.com/BrendanWilby/mphys-titanic/wiki/FAQ)
