@@ -6,7 +6,7 @@
 * Reference Differential Imaging (RDI)
 * [Age Isochrone](https://github.com/BrendanWilby/mphys-titanic/wiki/Age-Isochrone)
 * [Our Pipeline](https://github.com/BrendanWilby/mphys-titanic/wiki/Processing-Pipeline)
-* Detection 
+* Detection Map 
 * [Contrast Curve Calibration](https://github.com/BrendanWilby/mphys-titanic/wiki/Contrast-Curve-Calibration)
 * [Astrometry Correction](https://github.com/BrendanWilby/mphys-titanic/wiki/Astrometry-Correction)
 * [Common Proper Motion](https://github.com/BrendanWilby/mphys-titanic/wiki/Common-Proper-Motion)
