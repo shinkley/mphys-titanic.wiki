@@ -1,8 +1,6 @@
-*Method*
 We developed a pipeline, written in Python, for all our Keck image sequences, which can be separated into pre-processing, registering, post-processing and calibrating. The flow chart of our reduction pipeline can be seen in figure 3.1. First, flat-field, sky subtraction, bad-pixel and distor- tion corrections are applied to each frame in the sequence to remove unwanted noise and defects induced by the imager. Then, frames are aligned and registered by fitting the translucent spot at the centre of the coronagraphic mask with a Gaussian. Frames are discarded if they are over- saturated or will not align. After centring the image sequence, the PSF subtraction is applied to each frame to remove the speckle and compute the final image.
 
 For PSF subtraction, we perform PCA from Soummer et al. (2012), Quanz (2012) and LLSG from (Gomez Gonzalez et al., 2016) to model the optimal PSF, which can be used with matrix decomposition to remove the speckle pattern. These methods are available from Vortex Imaging Package (Gonzalez et al., 2017) in Python. We optimise the balance between the presence of speckle noise and the intensity of planetary signals. 
-
 
 Assuming the detection limit is the faintest speckle, calculating the SNR values of that speckle gives us the variation of the SNR to the number of PCs for the PCA. An optimal-PC is applied when the SNR is maximised. The detection map is applied to the residual cube to see if there are any potential astrophysical sources that do not show up in the final image. Optimal SNR is calculated in the PCA to prevent over- or under-subtraction of the stellar speckles.
 
