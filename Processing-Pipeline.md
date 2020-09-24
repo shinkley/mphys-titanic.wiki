@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/BrendanWilby/mphys-titanic/master/Common/data_pipeline.png | width=100)
+<img src="https://raw.githubusercontent.com/BrendanWilby/mphys-titanic/master/Common/data_pipeline.png" width="100" height="100">
