@@ -1,6 +1,5 @@
 **Getting started**
 * [Background](https://github.com/BrendanWilby/mphys-titanic/wiki/Background)
-* 
 
 **Data Processing**
 * Angular Differential Imaging (ADI) 
