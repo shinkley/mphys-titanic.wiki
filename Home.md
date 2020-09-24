@@ -4,7 +4,7 @@ mphys-titanic is a repository which manages codes and instructions for "Direct I
 
 The repository aims to provide a platform to store and aid the development of the scripts used in this project. mphys-titanic includes tools for data processing for direct imaging, contrast curve calibration, sensitivity analysis and a web database to visualise results of our survey. 
 
-Please go to the side bars to search for relevant topics. To update the scripts, please log the update in the corresponding "changeLog.md"
+Please go to the side bars to search for relevant topics. To update the scripts, please log the update in the corresponding "chlog_xxxx.md"
 
 If you have more questions regarding the scripts, please contact the developer who is responsible for the section (contacts can be found within the README.md)
 
