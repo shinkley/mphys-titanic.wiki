@@ -1,1 +1,2 @@
-<img src="https://raw.githubusercontent.com/BrendanWilby/mphys-titanic/master/Common/data_pipeline.png" width="100" height="100">
+
+<img src="https://raw.githubusercontent.com/BrendanWilby/mphys-titanic/master/Common/data_pipeline.png" alt="A flow chart of our data reduction pipeline with an image sequence of a science target, excluding additional measurements for any discoveries. Residual images, detection maps and output of sensitivity curve for both PCA and LLSG are saved. Sensitivity of each target is required to quantify the detection limit and occurrence rate of the planets for this survey." width="300" height="500">
