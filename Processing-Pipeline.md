@@ -16,7 +16,8 @@ Figure below shows the flow chart of our data reduction pipeline with an image s
 <img src="https://raw.githubusercontent.com/BrendanWilby/mphys-titanic/master/Common/data_pipeline.png" title="Angular" width="500" height="900"> 
 
 
-
+References: 
+[Soummer et al., 2012 ](https://iopscience.iop.org/article/10.3847/0004-637X/824/2/117)
 
 
 
