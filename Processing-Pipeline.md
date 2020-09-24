@@ -17,7 +17,8 @@ Figure below shows the flow chart of our data reduction pipeline with an image s
 
 
 References: 
-[Soummer et al., 2012 ](https://iopscience.iop.org/article/10.3847/0004-637X/824/2/117)
-
+* [Soummer et al., 2012 ](https://iopscience.iop.org/article/10.3847/0004-637X/824/2/117)
+* [Gonzalez et al., 2016](https://www.aanda.org/articles/aa/abs/2016/05/aa27387-15/aa27387-15.html)
+* [Gonzalez et al., 2017](https://iopscience.iop.org/article/10.3847/1538-3881/aa73d7/pdf)
 
 
